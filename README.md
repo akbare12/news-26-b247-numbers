@@ -1,8 +1,8 @@
 # news-26-b247-numbers — The World in One Day: Thursday 26 November 2026
 
-[![news-26-b247-numbers](https://make.fun/bounty/news-image-20261126/badge.svg)](https://make.fun/bounty/news-image-20261126)
-[![akbare12/news-26-b247-numbers](https://make.fun/bounty/news-image-20261126/badge.svg)](https://github.com/akbare12/news-26-b247-numbers)
-[![Thursday 26 November 2026](https://make.fun/bounty/news-image-20261126/badge.svg)](https://make.fun/bounty/news-image-20261126)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b247-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b247-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 Entry for the make.fun bounty **news-image-20261126** — sum up 26 November's
 world news in one image. A newspaper front page, "THE WORLD IN ONE DAY",
